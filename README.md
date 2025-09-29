@@ -412,8 +412,8 @@ cd freedomledger
 
 # Development
 npm run dev          # Start development server (localhost:3000)
-npm run build        # Build for production
-npm run start        # Start production server
+npm run build        # Build application
+npm run start        # Start application
 npm run lint         # Run ESLint
 npm run type-check   # TypeScript type checking
 
@@ -508,11 +508,11 @@ docker-compose down
 
 ---
 
-## 🚢 Deployment
+## 🚢 Deployment Architecture
 
-### Production Deployment
+### Development & Staging Deployment
 
-The application is deployed using Docker containers with the following architecture:
+The application can be deployed using Docker containers with the following architecture:
 
 ```mermaid
 graph TB
@@ -560,8 +560,8 @@ graph TB
 | Environment | Frontend URL | Backend URL | Database |
 |------------|--------------|-------------|----------|
 | Development | localhost:3000 | localhost:8000 | Local PostgreSQL |
-| Staging | staging.freedomledger.com | api-staging.freedomledger.com | AWS RDS |
-| Production | freedomledger.com | api.freedomledger.com | AWS RDS Multi-AZ |
+| Staging | staging.example.com | api-staging.example.com | Cloud Database |
+| Demo | demo.example.com | api-demo.example.com | Cloud Database |
 
 ---
 
@@ -671,7 +671,7 @@ Any unauthorized use, reproduction, or distribution is **strictly prohibited** a
 ## 🙏 Acknowledgments
 
 ### Technologies Used
-- [Next.js](https://nextjs.org/) - React framework for production
+- [Next.js](https://nextjs.org/) - React framework for web applications
 - [FastAPI](https://fastapi.tiangolo.com/) - Modern Python web framework
 - [Plaid](https://plaid.com/) - Financial data infrastructure
 - [Firebase](https://firebase.google.com/) - Authentication and hosting
@@ -696,7 +696,7 @@ This is a **professional portfolio demonstration** showcasing modern full-stack 
 - **Backend Proficiency**: FastAPI, PostgreSQL, async Python
 - **Integration Skills**: Plaid API, Firebase Auth, real-time data
 - **Security Awareness**: Encryption, authentication, compliance
-- **DevOps Knowledge**: Docker, CI/CD, production deployment
+- **DevOps Knowledge**: Docker, CI/CD, deployment strategies
 
 ### Licensing Inquiries
 For any licensing questions or professional inquiries regarding this portfolio project, please contact the repository owner through GitHub.
