@@ -1,0 +1,235 @@
+{
+  "accounts": [
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "balances": {
+        "available": 2450.20,
+        "current": 2450.20,
+        "iso_currency_code": "USD",
+        "limit": null,
+        "unofficial_currency_code": null
+      },
+      "mask": "0000",
+      "name": "Plaid Checking",
+      "official_name": "Plaid Gold Standard 0% Interest Checking",
+      "subtype": "checking",
+      "type": "depository"
+    }
+  ],
+  "added": [
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 1450.00,
+      "iso_currency_code": "USD",
+      "date": "2025-08-05",
+      "name": "Rent Payment",
+      "merchant_name": "Sunset Apartments",
+      "transaction_id": "txn_rent0905",
+      "payment_channel": "online",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "RENT_AND_UTILITIES",
+        "detailed": "RENT",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 120.32,
+      "iso_currency_code": "USD",
+      "date": "2025-08-06",
+      "name": "Trader Joe's",
+      "merchant_name": "Trader Joe's",
+      "transaction_id": "txn_groceries0906",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "FOOD_AND_DRINK",
+        "detailed": "GROCERIES",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 45.67,
+      "iso_currency_code": "USD",
+      "date": "2025-08-07",
+      "name": "Shell Gas",
+      "merchant_name": "Shell",
+      "transaction_id": "txn_gas0907",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "TRANSPORTATION",
+        "detailed": "GAS",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 15.23,
+      "iso_currency_code": "USD",
+      "date": "2025-08-08",
+      "name": "Starbucks Coffee",
+      "merchant_name": "Starbucks",
+      "transaction_id": "txn_coffee0908",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "FOOD_AND_DRINK",
+        "detailed": "COFFEE",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 82.90,
+      "iso_currency_code": "USD",
+      "date": "2025-08-09",
+      "name": "Target",
+      "merchant_name": "Target",
+      "transaction_id": "txn_retail0909",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "GENERAL_MERCHANDISE",
+        "detailed": "DEPARTMENT_STORES",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 65.10,
+      "iso_currency_code": "USD",
+      "date": "2025-08-10",
+      "name": "Uber Ride",
+      "merchant_name": "Uber",
+      "transaction_id": "txn_transport0810",
+      "payment_channel": "online",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "TRANSPORTATION",
+        "detailed": "RIDESHARE",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 35.75,
+      "iso_currency_code": "USD",
+      "date": "2025-08-11",
+      "name": "Chipotle",
+      "merchant_name": "Chipotle",
+      "transaction_id": "txn_food0811",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "FOOD_AND_DRINK",
+        "detailed": "RESTAURANTS",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 110.25,
+      "iso_currency_code": "USD",
+      "date": "2025-08-12",
+      "name": "San Diego Gas & Electric",
+      "merchant_name": "SDGE",
+      "transaction_id": "txn_util0812",
+      "payment_channel": "online",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "RENT_AND_UTILITIES",
+        "detailed": "ELECTRICITY",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 26.49,
+      "iso_currency_code": "USD",
+      "date": "2025-08-13",
+      "name": "Amazon Purchase",
+      "merchant_name": "Amazon",
+      "transaction_id": "txn_online0813",
+      "payment_channel": "online",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "GENERAL_MERCHANDISE",
+        "detailed": "ONLINE_MARKETPLACES",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 59.99,
+      "iso_currency_code": "USD",
+      "date": "2025-08-14",
+      "name": "Spotify Annual",
+      "merchant_name": "Spotify",
+      "transaction_id": "txn_sub0814",
+      "payment_channel": "online",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "ENTERTAINMENT",
+        "detailed": "STREAMING_SERVICES",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 18.40,
+      "iso_currency_code": "USD",
+      "date": "2025-08-15",
+      "name": "Starbucks Coffee",
+      "merchant_name": "Starbucks",
+      "transaction_id": "txn_coffee0815",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "FOOD_AND_DRINK",
+        "detailed": "COFFEE",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 140.78,
+      "iso_currency_code": "USD",
+      "date": "2025-08-16",
+      "name": "Vons Supermarket",
+      "merchant_name": "Vons",
+      "transaction_id": "txn_groceries0816",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "FOOD_AND_DRINK",
+        "detailed": "GROCERIES",
+        "confidence_level": "VERY_HIGH"
+      }
+    },
+    {
+      "account_id": "BxBXxLj1m4HMXBm9WZZmCWVbPjX16EHwv99vp",
+      "amount": 54.60,
+      "iso_currency_code": "USD",
+      "date": "2025-08-17",
+      "name": "Apple Store",
+      "merchant_name": "Apple",
+      "transaction_id": "txn_retail0817",
+      "payment_channel": "in store",
+      "pending": false,
+      "personal_finance_category": {
+        "primary": "GENERAL_MERCHANDISE",
+        "detailed": "ELECTRONICS",
+        "confidence_level": "VERY_HIGH"
+      }
+    }
+  ],
+  "modified": [],
+  "removed": [],
+  "next_cursor": "cursor_after_two_weeks",
+  "has_more": false,
+  "request_id": "req_TwoWeekTransactions",
+  "transactions_update_status": "HISTORICAL_UPDATE_COMPLETE"
+}

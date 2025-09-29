@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(uvicorn:*)",
+      "Bash(npm run dev:*)",
+      "Bash(grep:*)",
+      "Bash(taskkill:*)",
+      "Bash(git check-ignore:*)",
+      "Bash(npm run lint)",
+      "Bash(alembic init:*)",
+      "Bash(timeout:*)",
+      "Bash(node:*)",
+      "Bash(npm run build:*)",
+      "Bash(tasklist)",
+      "Bash(findstr:*)",
+      "Bash(netstat:*)",
+      "Bash(find:*)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "outputStyle": "default"
+}
