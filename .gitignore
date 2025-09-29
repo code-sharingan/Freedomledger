@@ -138,3 +138,17 @@ Thumbs.db
 CLAUDE.md
 internal/
 private/
+
+# Claude Code IDE files - keep local only
+.claude/
+*claude*
+*Claude*
+
+# MCP Server - AI development files
+backend/MCPServer/
+*mcp*
+*MCP*
+
+# AI development files
+*ai-agent*
+*ai_agent*
