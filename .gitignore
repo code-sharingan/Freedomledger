@@ -148,7 +148,3 @@ private/
 backend/MCPServer/
 *mcp*
 *MCP*
-
-# AI development files
-*ai-agent*
-*ai_agent*
