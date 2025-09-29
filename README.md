@@ -16,7 +16,8 @@
 ![Portfolio Project](https://img.shields.io/badge/🎯-Portfolio%20Project-red?style=for-the-badge)
 ![Not for Download](https://img.shields.io/badge/⚠️-NOT%20FOR%20DOWNLOAD-orange?style=for-the-badge)
 
-[Features](#-features) • [Architecture](#-architecture) • [Quick Start](#-quick-start) • [Documentation](#-documentation) • [License](#-license)
+[![Portfolio Project](https://img.shields.io/badge/📋-View%20Table%20of%20Contents-blue?style=flat-square)](#-table-of-contents)
+[![AI Coming Soon](https://img.shields.io/badge/🤖-AI%20Features%20Coming%20Soon-purple?style=flat-square)](#-ai-powered-insights-coming-soon)
 
 </div>
 
@@ -45,13 +46,69 @@ This project is protected under proprietary license. Any unauthorized use, downl
 
 </div>
 
+## 📋 Table of Contents
+
+<details>
+<summary><strong>📑 Click to expand full navigation</strong></summary>
+
+### 🎯 **Project Overview**
+- [Overview](#-overview) - Project introduction and purpose
+- [Portfolio Notice](#-important-portfolio-project-notice) - Usage restrictions and licensing
+- [Why FreedomLedger?](#-why-freedomledger) - Key differentiators and benefits
+
+### 🚀 **Features & Capabilities**
+- [Features](#-features) - Complete feature breakdown
+  - [Financial Data Management](#-financial-data-management)
+  - [Budget & Goal Tracking](#-budget--goal-tracking)
+  - [Multi-User Collaboration](#-multi-user-collaboration)
+  - [Advanced Visualizations](#-advanced-visualizations)
+  - [AI-Powered Insights (Coming Soon)](#-ai-powered-insights-coming-soon)
+
+### 🏗 **Technical Architecture**
+- [Architecture](#-architecture) - System design and technology stack
+  - [System Overview](#system-overview)
+  - [Technology Stack](#technology-stack)
+  - [Database Schema](#database-schema)
+  - [Data Flow Architecture](#data-flow-architecture)
+
+### 🛠 **Development & Setup**
+- [Quick Start](#-quick-start) - Get started in minutes
+  - [Prerequisites](#prerequisites)
+  - [Clone Repository](#1-clone-repository)
+  - [Environment Setup](#2-environment-setup)
+  - [Backend Setup](#3-backend-setup)
+  - [Frontend Setup](#4-frontend-setup)
+  - [Access Application](#5-access-the-application)
+
+### 📊 **Project Details**
+- [Feature Demonstrations](#-feature-demonstrations) - Visual examples
+- [Project Structure](#-project-structure) - File organization
+- [Development Commands](#-development-commands) - All available scripts
+- [Security Features](#-security-features) - Authentication and data protection
+
+### 📈 **Performance & Quality**
+- [Performance Metrics](#-performance-metrics) - Speed and optimization data
+- [Testing Strategy](#-testing-strategy) - QA approach and coverage
+- [API Documentation](#-api-documentation) - Endpoint specifications
+
+### 🚢 **Deployment & Infrastructure**
+- [Deployment Architecture](#-deployment-architecture) - Production setup
+- [Environment Configurations](#environment-configurations) - Multiple environments
+
+### 📄 **Legal & Contact**
+- [License & Usage](#-license--usage) - Proprietary restrictions
+- [Acknowledgments](#-acknowledgments) - Technologies and contributors
+- [Portfolio Contact](#-portfolio-contact) - Professional inquiries
+
+</details>
+
 ---
 
 ### 🌟 Why FreedomLedger?
 
 - **🔗 Real Financial Data**: Seamless integration with 11,000+ financial institutions via Plaid
 - **📊 Advanced Analytics**: Interactive visualizations with D3.js and Recharts
-- **🎯 Smart Goal Tracking**: AI-powered insights and personalized recommendations
+- **🎯 Smart Goal Tracking**: Comprehensive goal management with future AI insights
 - **👥 Collaborative Finance**: Group budgeting and advisor-client relationships
 - **🔒 Bank-Grade Security**: Firebase Authentication with encrypted data storage
 - **📱 Modern UI/UX**: Responsive design with real-time updates
@@ -84,11 +141,20 @@ This project is protected under proprietary license. Any unauthorized use, downl
 - **Dynamic Filtering**: Date ranges, categories, and custom filters
 - **Export Capabilities**: PDF reports and data export
 
-### 🧠 AI-Powered Insights
+### 🧠 AI-Powered Insights (Coming Soon)
+
+<div align="center">
+
+![AI Features Coming Soon](docs/images/ai-coming-soon.svg)
+
+</div>
+
 - **Spending Analysis**: Pattern recognition and anomaly detection
 - **Budget Recommendations**: AI-driven budget optimization
 - **Goal Achievement**: Predictive analytics for financial goals
 - **Risk Assessment**: Financial health scoring algorithm
+
+*🚧 AI features are currently in development and will be available in future updates*
 
 ---
 
@@ -711,6 +777,6 @@ For any licensing questions or professional inquiries regarding this portfolio p
 ![Portfolio](https://img.shields.io/badge/TYPE-PORTFOLIO-blue?style=for-the-badge)
 ![No Download](https://img.shields.io/badge/USAGE-VIEW%20ONLY-orange?style=for-the-badge)
 
-[⬆ Back to top](#-freedomledger)
+[📋 Table of Contents](#-table-of-contents) • [⬆ Back to Top](#-freedomledger)
 
 </div>
