@@ -464,7 +464,7 @@ freedomledger/
 │   └── 📄 CONTRIBUTING.md        # Contribution guidelines
 │
 ├── 📄 README.md                   # This file
-├── 📄 CLAUDE.md                   # Development guidelines
+├── 📄 LICENSE                     # Proprietary license
 └── 📄 docker-compose.yml         # Container orchestration
 ```
 
